@@ -1,0 +1,6 @@
+public_data/
+cache/
+tng_slabs/
+__pycache__/
+.ipynb_checkpoints/
+figs/
